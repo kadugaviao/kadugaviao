@@ -29,6 +29,12 @@ A prototype for the AMF museum: point your phone at an artwork and it recognizes
 its story with narrated audio. Runs with a single `docker compose up`, including a public HTTPS tunnel and QR code.
 `Spring Boot` `PostgreSQL` `A-Frame` `MindAR` `Piper TTS` `Docker`
 
+**[Claude Prompt Skill](https://github.com/kadugaviao/claude-prompt-skill)**
+A `/prompt` skill for Claude Code that turns a rushed request into a structured prompt (goal, context, scope,
+constraints, done criteria, autonomy, response format) tailored to 9 task types, and runs nothing until you approve it.
+Each version is gated by an eval suite: isolated `claude -p` runs and blind double grading against a baseline.
+`Claude Code` `Prompt Engineering` `Python`
+
 **[Spring Claude Kit](https://github.com/kadugaviao/claude-spring-agents)**
 Claude Code customization for Spring Boot projects: a skill, four subagents (test writer, reviewer,
 migrations, build runner) and Python hooks that lock down what each agent is allowed to edit and run.
