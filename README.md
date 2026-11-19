@@ -24,7 +24,7 @@ production at my university. Every runtime choice is benchmarked (ONNX Runtime v
 FP32/FP16/INT8), and privacy follows LGPD: consent, encrypted embeddings, real deletion.
 `Java 21` `Spring Boot` `React` `Python` `OpenVINO` `Redis Streams` `PostgreSQL` `Docker`
 
-**[Art Identifier](https://github.com/kadugaviao/art_identifier_amf)**
+**Art Identifier** · *(private repo)*
 A prototype for the AMF museum: point your phone at an artwork and it recognizes the piece in AR and tells
 its story with narrated audio. Runs with a single `docker compose up`, including a public HTTPS tunnel and QR code.
 `Spring Boot` `PostgreSQL` `A-Frame` `MindAR` `Piper TTS` `Docker`
