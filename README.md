@@ -19,20 +19,6 @@ Right now I'm freelancing, building a scheduling system for a padel club.
 
 ## 🛠️ What I'm building
 
-**[Computer Vision Presence](https://github.com/kadugaviao/computer_vision_class_presence)**
-Face-recognition attendance: the classroom camera recognizes enrolled students and marks them present live
-on the teacher's panel. A from-scratch rewrite of CAMAMF, the attendance system I worked on that ran in
-production at my university. Every runtime choice is benchmarked (ONNX Runtime vs OpenVINO, CPU vs Intel iGPU,
-FP32/FP16/INT8), and privacy follows LGPD: consent, encrypted embeddings, real deletion.
-`Java 21` `Spring Boot` `React` `Python` `OpenVINO` `Redis Streams` `PostgreSQL` `Docker`
-
-**[Art Identifier · OntoArte](https://github.com/kadugaviao/art_identifier_amf)**
-A prototype for the AMF museum: point your phone at a painting by Antonio Meneghetti and the site recognizes it,
-shows the title in AR and Toninho, the mascot, tells its story with narrated audio. It all runs from the browser,
-no app to install. One `docker compose up` brings up everything, including a public HTTPS tunnel and a QR code.
-Tested end to end with a fake camera, with CI on every pull request.
-`Spring Boot` `React` `TypeScript` `MindAR` `A-Frame` `Piper TTS` `PostgreSQL` `Docker`
-
 **[claude-prompt-skill](https://github.com/kadugaviao/claude-prompt-skill)**
 A `/prompt` skill for Claude Code that turns a rushed request into a structured prompt (goal, context, scope,
 constraints, done criteria, autonomy, response format) tailored to 9 task types, and runs nothing until you approve it.
@@ -44,6 +30,20 @@ I use it in all my current projects.
 Claude Code customization for Spring Boot projects: a skill, four subagents (test writer, reviewer,
 migrations, build runner) and Python hooks, with their own test suite, that lock down what each agent is allowed to edit and run.
 `Claude Code` `Python` `Bash`
+
+**[Art Identifier · OntoArte](https://github.com/kadugaviao/art_identifier_amf)**
+A prototype for the AMF museum: point your phone at a painting by Antonio Meneghetti and the site recognizes it,
+shows the title in AR and Toninho, the mascot, tells its story with narrated audio. It all runs from the browser,
+no app to install. One `docker compose up` brings up everything, including a public HTTPS tunnel and a QR code.
+Tested end to end with a fake camera, with CI on every pull request.
+`Spring Boot` `React` `TypeScript` `MindAR` `A-Frame` `Piper TTS` `PostgreSQL` `Docker`
+
+**[Computer Vision Presence](https://github.com/kadugaviao/computer_vision_class_presence)**
+Face-recognition attendance: the classroom camera recognizes enrolled students and marks them present live
+on the teacher's panel. A from-scratch rewrite of CAMAMF, the attendance system I worked on that ran in
+production at my university. Every runtime choice is benchmarked (ONNX Runtime vs OpenVINO, CPU vs Intel iGPU,
+FP32/FP16/INT8), and privacy follows LGPD: consent, encrypted embeddings, real deletion.
+`Java 21` `Spring Boot` `React` `Python` `OpenVINO` `Redis Streams` `PostgreSQL` `Docker`
 
 **[Owlbear Rodeo Handouts](https://github.com/kadugaviao/handouts_owlbear_extension)**
 Extension for the Owlbear Rodeo virtual tabletop: the game master opens an illustration, keeps private notes on it,
