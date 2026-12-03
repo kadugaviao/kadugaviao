@@ -15,7 +15,14 @@ I like backend work that holds up outside the demo: APIs with clear boundaries, 
 and technical decisions backed by measurements instead of opinions. Lately that has meant computer vision
 pipelines, augmented reality on the web, and tooling for AI coding agents.
 
-Right now I'm freelancing, building a scheduling system for a padel club.
+## 📌 Right now
+
+- Building a scheduling system for a padel club (freelance)
+- Building the website for the AWS Student Builder Group I'm working to start at AMF: a pre-rendered React site
+  in Portuguese and English on S3 + CloudFront, and a Spring Boot API on AWS Lambda with SnapStart
+  (cold start down from ~2.7 s to ~0.9 s), API Gateway and DynamoDB
+- Improving my Claude Code skills and agents with every new project
+- Open to internship and junior roles in backend or software development, remote or on-site
 
 ## 🛠️ What I'm building
 
@@ -85,10 +92,3 @@ Also: SQL Server, OpenVINO, n8n, Proxmox, REST APIs, Server-Sent Events.
 - 🧑‍🏫 **Teaching assistant**, Computer Organization & Architecture
 
 Outside of class I keep a Proxmox home lab running, tinker with ESP32 boards, and build tools for my tabletop RPG group.
-
-## 📊 Stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kadugaviao&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kadugaviao&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
